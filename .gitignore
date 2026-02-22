@@ -1,0 +1,17 @@
+# 環境変数（秘密情報）
+.env
+.env.local
+.env.*.local
+
+# 依存関係
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# OS
+.DS_Store
+
+# ログ
+*.log
